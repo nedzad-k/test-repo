@@ -10,7 +10,68 @@ Comments are stored in Serverless Redis ([Upstash](http://upstash.com/)).
 
 [https://blog-with-comment.vercel.app/](https://blog-with-comment.vercel.app/)
 
-## `1` Project set up
+## Installation
+
+### Prerequisites
+
+- Node.js 14.x or later
+- npm or Yarn package manager
+
+### Steps
+
+1. **Clone the repository**
+
+```bash
+git clone <repository-url>
+cd blog-with-comment
+```
+
+2. **Install dependencies**
+
+```bash
+npm install
+# or
+yarn install
+```
+
+3. **Set up environment variables**
+
+Create a `.env.local` file in the root directory:
+
+```bash
+cp .env.local.example .env.local
+```
+
+Then configure the following environment variables in `.env.local`:
+
+- `REDIS_URL`: Your Upstash Redis database URL
+- `NEXT_PUBLIC_AUTH0_DOMAIN`: Your Auth0 domain
+- `NEXT_PUBLIC_AUTH0_CLIENT_ID`: Your Auth0 client ID
+- `NEXT_PUBLIC_AUTH0_ADMIN_EMAIL`: Admin user email for comment moderation
+
+See the configuration sections below for detailed setup instructions.
+
+4. **Run the development server**
+
+```bash
+npm run dev
+# or
+yarn dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
+
+5. **Build for production**
+
+```bash
+npm run build
+npm start
+# or
+yarn build
+yarn start
+```
+
+## `1` Project set up (Alternative)
 
 Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app)
 with [npm](https://docs.npmjs.com/cli/init) or [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/) to bootstrap the
